@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><PlatformTarget>x64</PlatformTarget>
+<TargetFramework>net6.0</TargetFramework>
+<GameDir Condition="'$(GameDir)'==''">D:\Steam\steamapps\common\TheLongDark</GameDir>
+<EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+</PropertyGroup>
+<ItemGroup>
+<Compile Include="CoopReading.cs"/>
+<Reference Include="$(GameDir)\MelonLoader\net6\MelonLoader.dll;$(GameDir)\MelonLoader\net6\0Harmony.dll;$(GameDir)\MelonLoader\net6\Il2CppInterop.Runtime.dll;$(GameDir)\MelonLoader\Il2CppAssemblies\Assembly-CSharp.dll;$(GameDir)\MelonLoader\Il2CppAssemblies\UnityEngine.CoreModule.dll;$(GameDir)\MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll;$(GameDir)\Mods\SkyCoopClient.dll;$(GameDir)\Mods\SkyCoopServer.dll" Private="false"/>
+</ItemGroup>
+</Project>
